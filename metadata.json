@@ -1,0 +1,5 @@
+{
+  "name": "Animated Icon Designer",
+  "description": "An application that uses AI to generate animated SVG icons based on user descriptions. Users can specify the icon and the desired animation, and the app provides the SVG and CSS code.",
+  "requestFramePermissions": []
+}
